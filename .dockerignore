@@ -1,0 +1,10 @@
+.env
+.git
+.gitignore
+*.md
+.vscode
+.idea
+*.test
+*.out
+vendor/
+tmp/
